@@ -1,7 +1,5 @@
 Necesitas usar
 Ver la version de git
-```
-
 
 Ver configuraciones:
 ```bash
